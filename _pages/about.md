@@ -8,10 +8,26 @@ redirect_from:
   - /about.html
 ---
 
+<style>
+.page__content img.affiliation-logo {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin: 0 0.2em 0 0;
+  vertical-align: -0.15em;
+  object-fit: contain;
+}
+</style>
+
+I am currently a Researcher at <img class="affiliation-logo" src="https://static.alibabagroup.com/static/favicon.ico" alt="">Token Foundry (formerly Tongyi Lab), Alibaba Token Hub, Alibaba Group. I obtained my Ph.D. from the [Department of Data Science and Artificial Intelligence](https://www.polyu.edu.hk/en/dsai/), <img class="affiliation-logo" src="https://www.polyu.edu.hk/-/media/department/home/setting/favicon.ico?rev=3645ae56c1674f7ba7ff351ec16123df&amp;hash=362CCC9C57A3CEBB5D28EEA507E98503" alt="">[The Hong Kong Polytechnic University (PolyU)](https://www.polyu.edu.hk/), under the supervision of [Prof. Xiao-Ming Wu](https://www4.comp.polyu.edu.hk/~csxmwu/), during which I was remotely visiting <img class="affiliation-logo" src="https://www.uic.edu/img/icons/favicon-32x32.png" alt="">[the University of Illinois at Chicago (UIC)](https://www.uic.edu/) and honored to work with [Prof. Philip S. Yu](https://scholar.google.com/citations?user=D0lL1r0AAAAJ&hl=en).
+
+Prior to that, I obtained my Master degree from <img class="affiliation-logo" src="https://www.pku.edu.cn/pku_logo_red.png" alt="">[Peking University (PKU)](https://www.pku.edu.cn/) under the supervision of [Prof. Yasha Wang](https://faculty.pku.edu.cn/wangyasha/zh_CN/more/10532/jsjjgd/index.htm) and Bachelor degree from <img class="affiliation-logo" src="https://www.hit.edu.cn/_upload/tpl/02/df/735/template735/images/touch-icon-iphone.png" alt="">[Harbin Institute of Technology, Weihai (HIT)](https://www.hitwh.edu.cn/).
+
+<!--
 I am currently a Researcher at Token Foundry (formerly Tongyi Lab), Alibaba Token Hub, Alibaba Group. I obtained my Ph.D. from the [Department of Data Science and Artificial Intelligence](https://www.polyu.edu.hk/en/dsai/), [The Hong Kong Polytechnic University (PolyU)](https://www.polyu.edu.hk/), under the supervision of [Prof. Xiao-Ming Wu](https://www4.comp.polyu.edu.hk/~csxmwu/), during which I was remotely visiting [the University of Illinois at Chicago (UIC)](https://www.uic.edu/) and honored to work with [Prof. Philip S. Yu](https://scholar.google.com/citations?user=D0lL1r0AAAAJ&hl=en).
 
 Prior to that, I obtained my Master degree from [Peking University (PKU)](https://www.pku.edu.cn/) under the supervision of [Prof. Yasha Wang](https://faculty.pku.edu.cn/wangyasha/zh_CN/more/10532/jsjjgd/index.htm) and Bachelor degree from [Harbin Institute of Technology, Weihai (HIT)](https://www.hitwh.edu.cn/).
-
+-->
 
 # Research Interests
 My research focuses on Natural Language Processing (NLP) and Large Language Models (LLMs), with an emphasis on continual adaptation and capability evolution.
